@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PIOHSPC — Pacific Institute of Occupational Health & Safety Professional Consultancy</title>
+  <meta name="description" content="Pacific Institute of Occupational Health and Safety Professional Consultancy — Safety training, audits, and advisory." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+	<link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"><img src="images/Logo_Only.png"></div>
+        <div>
+          <h1>PIOHSPC</h1>
+          <p class="small">Pacific Institute of Occupational Health & Safety Professional Consultancy</p>
+        </div>
+      </div>
+
+      <nav>
+        <div class="nav-links" id="navLinks" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+        <a href="#contact" class="cta">Get Consultation</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-left">
+  <div class="badges">
+    <span class="badge">ISO-aligned</span>
+    <span class="badge">Risk Assessment</span>
+    <span class="badge">Training & Audits</span>
+  </div>
+
+  <h2 class="hero-title">
+    Keeping workplaces safe through
+    <span class="highlight">practical</span>,
+    <span class="highlight">modern</span> occupational
+    <span class="highlight">health & safety</span>.
+  </h2>
+
+  <p class="hero-subtext">
+    We provide HSE consulting, training, and compliance services across the Pacific region.
+    Our mission is to help organizations create safer, more productive working environments
+    through <strong>modern solutions</strong> and <strong>global best practices</strong>.
+  </p>
+
+  <div class="hero-actions">
+    <a class="chip primary" href="#projects">View Gallery ↓</a>
+    <span class="muted small">or <a href="#contact" class="book_a_consult">Book a Consult</a></span>
+  </div>
+</div>
+
+        <aside class="hero-card" aria-labelledby="company-overview">
+          <img src="images/aboutus.jpg" alt="">
+          <h3 id="company-overview">Company Overview</h3>
+          <p class="muted small">Tailored HSE solutions — audits, management systems, training, and incident response.</p>
+          <div style="margin-top:12px">
+            <div class="muted small"><strong>Coverage:</strong> Pacific Region</div>
+            <div class="muted small"><strong>Established:</strong> 2016</div>
+            <div class="muted small"><strong>Email:</strong> info@piohspc.example</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services" style="margin-top:40px">
+        <h2>Our Services</h2>
+        <div class="features" role="list">
+          <div class="feature" role="listitem">
+            <img src="images/Consult.jpg" alt="">
+            <h4>Consulting</h4>
+            <p>Policy development, compliance gap analysis and incident investigation.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <img src="images/Training.jpg" alt="">
+            <h4>Training</h4>
+            <p>Practical workshops, toolbox talks and certification preparation.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <img src="images/Services.jpg" alt="">
+            <h4>Audits</h4>
+            <p>Systematic inspection and evaluation to ensure occupational health and safety compliance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" style="margin-top:40px">
+        <h2>Gallery</h2>
+        <p class="muted small">Selected images from training sessions, workshops, and on-site inspections.</p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project" data-img="images/21_tn.jpg" tabindex="0" role="button" aria-pressed="false" aria-label="Open image: Training Session">
+            <img src="images/21.jpg" alt="Training session with instructor and participants" loading="lazy">
+            <div class="meta">
+              <h3>Training Session</h3>
+              <p>Professional health and safety training programs for corporate teams.</p>
+            </div>
+          </article>
+
+          <article class="project" data-img="images/7_tn.jpg" tabindex="0" role="button" aria-pressed="false" aria-label="Open image: Safety Workshop">
+            <img src="images/7.jpg" alt="Safety workshop group exercise" loading="lazy">
+            <div class="meta">
+              <h3>Safety Workshop</h3>
+              <p>Hands-on workshops to enhance awareness and application of safety principles.</p>
+            </div>
+          </article>
+
+          <article class="project" data-img="images/13_tn.jpg" tabindex="0" role="button" aria-pressed="false" aria-label="Open image: On-site Inspection">
+            <img src="images/13.jpg" alt="On-site inspection of equipment" loading="lazy">
+            <div class="meta">
+              <h3>On-site Inspection</h3>
+              <p>Regular inspection and safety monitoring for compliance assurance.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:40px">
+        <h2>Contact & Bookings</h2>
+        <p class="muted small">Reach out for audits, training or consultancy services.</p>
+
+        <div class="contact-grid">
+          <div>
+            <form class="form" id="contactForm" novalidate>
+              <label class="small" for="name">Full name</label>
+              <input required id="name" name="name" placeholder="Enter Full Name" autocomplete="name">
+
+              <label class="small" for="email">Email</label>
+              <input required id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email">
+
+              <label class="small" for="message">Message</label>
+              <textarea required id="message" name="message" rows="4" placeholder="Tell us about your needs"></textarea>
+
+              <button type="submit">Send message</button>
+              <div id="formStatus" class="small muted" style="margin-top:8px" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside class="hero-card" aria-labelledby="office">
+            <img style="width: 300px;" src="images/18_tn.jpg" alt="">
+            <h3 id="office">Office</h3>
+            <p class="muted small">Pacific HQ — Remote & onsite engagements across the region.</p>
+            <p class="muted small">Email: info@piohspc.com<br>Phone: +63 912 345 6789</p>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div class="small muted">© Pacific Institute of Occupational Health & Safety Professional Consultancy — 2016–2021</div>
+        <!-- <div class="small muted">Designed by Kurt Kinch</div> -->
+      </div>
+    </footer>
+  </div>
+
+  <a class="resume-pill" href="#contact" aria-label="Contact us">Contact Us</a>
+
+  <!-- Lightbox markup -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-hidden="true" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-inner" role="document">
+      <button class="lb-close" id="lbClose" aria-label="Close preview">✕</button>
+      <img class="lb-img" id="lbImg" src="" alt="Preview image">
+      <div class="lb-row" style="justify-content:center;gap:20px">
+        <button class="lb-controls" id="lbPrev" aria-label="Previous image">◀</button>
+        <div id="lbTitle" class="small" style="color:var(--muted)"></div>
+        <button class="lb-controls" id="lbNext" aria-label="Next image">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
